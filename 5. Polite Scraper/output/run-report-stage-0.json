@@ -1,0 +1,18 @@
+{
+  "started_at": "2026-12-18T11:36:53.119136Z",
+  "duration_seconds": 0.009,
+  "stage": 0,
+  "robots_status": 404,
+  "catalogue_pages": 0,
+  "discovered": 0,
+  "unique_urls": 0,
+  "detail_pages": 0,
+  "pages_fetched": 0,
+  "cache_hits": 0,
+  "http_attempts": 0,
+  "valid_records": 0,
+  "invalid_records": 0,
+  "failed_pages": 0,
+  "injected_failure": false,
+  "complete": false
+}
