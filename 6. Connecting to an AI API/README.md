@@ -177,3 +177,4 @@ Get-Content logs/quarantine.jsonl
 ## Stop the Server
 
 Press `Ctrl + C` in the terminal running the server.
+
